@@ -1,0 +1,94 @@
+{
+  "name": "Instagram Hashtag Reels + Speech Transcripts to Google Sheets",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/miskic~instagram-posts-scraper/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "token",
+              "value": "YOUR_APIFY_TOKEN"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"hashtags\": [\"coffee\"],\n  \"hashtagMediaType\": \"reels\",\n  \"resultsLimit\": 10,\n  \"includeTranscript\": true,\n  \"onlyNew\": true,\n  \"monitorName\": \"coffee-reels-hooks\"\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "name": "Scrape Instagram Reels & Transcripts",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [240, 0]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "url",
+          "value": "PASTE_YOUR_GOOGLE_SHEET_URL"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Creator": "={{ $json.ownerUsername }}",
+            "Posted": "={{ $json.takenAt }}",
+            "Plays": "={{ $json.plays }}",
+            "Likes": "={{ $json.likes }}",
+            "Comments": "={{ $json.comments }}",
+            "Caption": "={{ $json.caption }}",
+            "Transcript": "={{ $json.transcript || '' }}",
+            "Reel URL": "={{ $json.url }}"
+          }
+        },
+        "options": {}
+      },
+      "name": "Add to Google Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [520, 0]
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "Scrape Instagram Reels & Transcripts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Scrape Instagram Reels & Transcripts": {
+      "main": [
+        [
+          {
+            "node": "Add to Google Sheets",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

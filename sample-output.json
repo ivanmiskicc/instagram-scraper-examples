@@ -1,0 +1,91 @@
+[
+  {
+    "rowType": "post",
+    "id": "4054199419283941437",
+    "shortCode": "DhDaORLA6g9",
+    "url": "https://www.instagram.com/reel/DhDaORLA6g9/",
+    "type": "reel",
+    "caption": "To achieve his image for Pictures of the Year 2026, National Geographic Explorer and photographer @jaimerojo spent 140 hours in a cloud forest in Mexico’s El Triunfo Biosphere Reserve, waiting to capture this extraordinary bird in flight.",
+    "hashtags": [],
+    "mentions": [
+      "jaimerojo",
+      "explorecanada"
+    ],
+    "likes": 103801,
+    "comments": 548,
+    "plays": 2531816,
+    "videoDuration": 28.528,
+    "carouselCount": null,
+    "takenAt": "2026-12-17T14:41:34.000Z",
+    "ownerId": null,
+    "ownerUsername": "natgeo",
+    "ownerFullName": "National Geographic",
+    "ownerVerified": true,
+    "coauthors": [],
+    "location": null,
+    "locationId": null,
+    "locationFacebookPlacesId": null,
+    "locationLat": null,
+    "locationLng": null,
+    "isPaidPartnership": true,
+    "imageUrl": "https://www.instagram.com/reel/DhDaORLA6g9/media/?size=l",
+    "videoUrl": null,
+    "profile": "natgeo",
+    "source": "https://www.instagram.com/reel/DhDaORLA6g9/",
+    "scrapedAt": "2026-12-21T20:34:29.599Z",
+    "transcript": "This is a beautiful and relaxing meditation melody that helps you to calm down.",
+    "transcriptSegments": [
+      {
+        "start": 0,
+        "end": 28.605,
+        "text": "This is a beautiful and relaxing meditation melody that helps you to calm down."
+      }
+    ]
+  },
+  {
+    "rowType": "post",
+    "id": "4012219040578107707",
+    "shortCode": "DeuQ_Wyt3k7",
+    "url": "https://www.instagram.com/reel/DeuQ_Wyt3k7/",
+    "type": "reel",
+    "caption": "The Coffee Home ☕️🍯\n#coffee #viral #foruyou #coffeetime #HomeCafe",
+    "hashtags": [
+      "coffee",
+      "viral",
+      "foruyou",
+      "coffeetime",
+      "homecafe"
+    ],
+    "mentions": [],
+    "likes": 1675,
+    "comments": 37,
+    "plays": 26373,
+    "videoDuration": 90.904,
+    "carouselCount": null,
+    "takenAt": "2026-10-20T16:35:39.000Z",
+    "ownerId": "73826268703",
+    "ownerUsername": "the.coffee.home4",
+    "ownerFullName": "The Coffee Home",
+    "ownerVerified": false,
+    "coauthors": [],
+    "location": null,
+    "locationId": null,
+    "locationFacebookPlacesId": null,
+    "locationLat": null,
+    "locationLng": null,
+    "isPaidPartnership": false,
+    "imageUrl": "https://www.instagram.com/reel/DeuQ_Wyt3k7/media/?size=l",
+    "videoUrl": null,
+    "profile": "the.coffee.home4",
+    "source": "#coffee",
+    "scrapedAt": "2026-12-21T20:34:36.779Z",
+    "transcript": "The wind blows through the trees.",
+    "transcriptSegments": [
+      {
+        "start": 53.64,
+        "end": 56.49,
+        "text": "The wind blows through the trees."
+      }
+    ]
+  }
+]
