@@ -1,10 +1,10 @@
-# Instagram Scraper API: Python, JavaScript, n8n and MCP examples
+# Instagram Reels, Hashtags & Transcripts Scraper API: Python, JS, n8n & MCP examples
 
 All-in-one public Instagram scraper for **profiles**, **single post/reel URLs**, **hashtags**, **keyword reel search**
 and **location pages** — with optional **Reel speech-to-text transcripts** (with timestamps) and **profile stats +
 engagement rate**. No login, no cookies, no proxies to manage.
 
-These examples call [Instagram Posts Scraper API](https://apify.com/miskic/instagram-posts-scraper) on Apify (**$0.44
+These examples call [Instagram Reels, Hashtags & Transcripts Scraper API](https://apify.com/miskic/instagram-posts-scraper) on Apify (**$0.44
 per 1,000 posts** on Starter vs $1.50–$2.30 on market leaders; optional add-ons: Reel transcripts **$6.50/1K spoken
 reels** with $0 for photos/silent clips, profile stats + engagement rate **$3.00/1K profiles**). The free Apify plan is
 enough to run every example below.
